@@ -1,0 +1,260 @@
+/* ============================================
+   MULTI RENTAL S.A de C.V
+   ============================================ */
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #ffffff;
+  color: #1E293B;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #EFF6FF; }
+::-webkit-scrollbar-thumb { background: #93C5FD; border-radius: 3px; }
+
+html { scroll-behavior: smooth; }
+
+/* ============================================
+   ANIMACIONES
+   ============================================ */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(37,211,102,0.3); }
+  50% { box-shadow: 0 0 40px rgba(37,211,102,0.6); }
+}
+@keyframes gradient-shift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-fade-up { animation: fadeUp 0.8s ease-out forwards; }
+.animate-float { animation: float 6s ease-in-out infinite; }
+.animate-pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
+.animate-spin-slow { animation: spin-slow 20s linear infinite; }
+
+.delay-200 { animation-delay: 0.2s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-600 { animation-delay: 0.6s; }
+.delay-700 { animation-delay: 0.7s; }
+.delay-800 { animation-delay: 0.8s; }
+
+.hidden-anim { opacity: 0; }
+
+/* ============================================
+   HERO
+   ============================================ */
+.hero-gradient {
+  background: linear-gradient(135deg, #0F172A 0%, #1E3A5F 25%, #1E40AF 50%, #2563EB 75%, #3B82F6 100%);
+  background-size: 300% 300%;
+  animation: gradient-shift 10s ease infinite;
+}
+.hero-grid {
+  background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+.hero-accent-text {
+  background: linear-gradient(to right, #F59E0B, #FDE68A, #F59E0B);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.clock-ring {
+  border: 3px solid rgba(255,255,255,0.15);
+  border-top-color: #F59E0B;
+  border-radius: 50%;
+}
+.badge-247 {
+  background: linear-gradient(135deg, #F59E0B, #F97316);
+  color: white;
+  font-weight: 800;
+  font-size: 11px;
+  letter-spacing: 0.05em;
+}
+.wave-divider { position: relative; }
+.wave-divider::after {
+  content: '';
+  position: absolute;
+  bottom: -2px; left: 0;
+  width: 100%; height: 60px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 60'%3E%3Cpath fill='%23ffffff' d='M0,30 C360,60 720,0 1080,30 C1260,45 1380,40 1440,30 L1440,60 L0,60 Z'/%3E%3C/svg%3E") no-repeat bottom;
+  background-size: cover;
+}
+
+/* ============================================
+   TICKER
+   ============================================ */
+.ticker-track { animation: ticker 30s linear infinite; }
+.ticker-track:hover { animation-play-state: paused; }
+
+/* ============================================
+   NAVEGACIÓN
+   ============================================ */
+.nav-scrolled {
+  background: rgba(255,255,255,0.97) !important;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 4px 30px rgba(30,64,175,0.1);
+}
+.nav-scrolled .nav-link { color: #1E293B !important; }
+.nav-scrolled .nav-link:hover { color: #2563EB !important; }
+.nav-scrolled .logo-text { color: #1E40AF !important; }
+
+/* ============================================
+   MENÚ MÓVIL — CORREGIDO: display:none por defecto
+   ============================================ */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 288px;
+  height: 100%;
+  z-index: 60;
+  background: #ffffff;
+  box-shadow: -10px 0 40px rgba(0,0,0,0.15);
+  /* CLAVE: oculto completamente por defecto */
+  display: none;
+}
+.mobile-menu.open {
+  display: block;
+  animation: slideInRight 0.35s ease-out forwards;
+}
+@keyframes slideInRight {
+  from { transform: translateX(100%); opacity: 0.5; }
+  to { transform: translateX(0); opacity: 1; }
+}
+.mobile-menu-inner {
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+}
+
+/* Overlay */
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  z-index: 55;
+  /* CLAVE: oculto por defecto */
+  display: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.menu-overlay.visible {
+  display: block;
+  opacity: 1;
+}
+
+/* ============================================
+   TARJETAS MISIÓN / VISIÓN
+   ============================================ */
+.mv-card {
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+.mv-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 4px; height: 0;
+  background: linear-gradient(to bottom, #2563EB, #60A5FA);
+  transition: height 0.5s ease;
+  border-radius: 0 2px 2px 0;
+}
+.mv-card:hover::before { height: 100%; }
+.mv-card:hover {
+  box-shadow: 0 20px 50px -12px rgba(30,64,175,0.2);
+  transform: translateY(-4px);
+}
+
+/* ============================================
+   TARJETAS DE PRODUCTO
+   ============================================ */
+.product-card { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 60px -12px rgba(30,64,175,0.25);
+}
+.product-card:hover .product-img { transform: scale(1.08); }
+.product-img { transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1); }
+
+/* ============================================
+   BOTÓN WHATSAPP
+   ============================================ */
+.whatsapp-btn { background: #25D366; transition: all 0.3s ease; }
+.whatsapp-btn:hover {
+  background: #1DA851;
+  transform: scale(1.03);
+  box-shadow: 0 10px 30px -5px rgba(37,211,102,0.5);
+}
+.float-whatsapp {
+  animation: pulse-glow 2s ease-in-out infinite;
+  box-shadow: 0 0 20px rgba(37,211,102,0.4);
+}
+.float-whatsapp:hover {
+  animation: none;
+  transform: scale(1.15);
+  box-shadow: 0 0 40px rgba(37,211,102,0.6);
+}
+
+/* ============================================
+   FORMULARIO
+   ============================================ */
+.form-input:focus {
+  border-color: #3B82F6;
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.15);
+}
+.select-arrow {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+  background-position: right 0.75rem center;
+  background-repeat: no-repeat;
+  background-size: 1.25em;
+}
+.submit-btn:disabled { opacity: 0.7; cursor: not-allowed; }
+
+/* ============================================
+   STATS
+   ============================================ */
+.stat-item { transition: transform 0.3s ease; }
+.stat-item:hover { transform: scale(1.08); }
+
+/* ============================================
+   TOAST
+   ============================================ */
+.toast {
+  transform: translateX(120%);
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.toast.show { transform: translateX(0); }
+
+/* ============================================
+   DECORATIVOS
+   ============================================ */
+.blob-1 {
+  position: absolute; width: 500px; height: 500px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(59,130,246,0.08) 0%, transparent 70%);
+  top: -100px; right: -150px; pointer-events: none;
+}
+.blob-2 {
+  position: absolute; width: 400px; height: 400px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(96,165,250,0.06) 0%, transparent 70%);
+  bottom: -50px; left: -100px; pointer-events: none;
+}

@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MULTI RENTAL S.A de C.V — Renta de Equipo 24/7</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../Empresa/css/style.css">
+</head>
+<body>
+
+  <!-- ============ NAVEGACIÓN ============ -->
+  <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500" style="background: transparent;">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-3 group">
+        <div class="relative w-11 h-11 rounded-xl bg-white/15 backdrop-blur flex items-center justify-center border border-white/25 group-hover:bg-white/25 transition-all">
+          <span class="text-lg font-black text-white leading-none">24<span class="text-amber-400">7</span></span>
+        </div>
+        <div class="hidden sm:block">
+          <span class="logo-text text-base font-bold text-white transition-colors leading-tight block">MULTI RENTAL</span>
+          <span class="text-[10px] text-blue-200/70 font-medium tracking-widest uppercase">S.A de C.V</span>
+        </div>
+      </a>
+
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#inicio" class="nav-link text-sm font-medium text-white/80 hover:text-white transition-colors">Inicio</a>
+        <a href="#nosotros" class="nav-link text-sm font-medium text-white/80 hover:text-white transition-colors">Nosotros</a>
+        <a href="#productos" class="nav-link text-sm font-medium text-white/80 hover:text-white transition-colors">Equipo</a>
+        <a href="#contacto" class="nav-link text-sm font-medium text-white/80 hover:text-white transition-colors">Contacto</a>
+        <a href="tel:+76017886" class="ml-2 px-5 py-2.5 bg-amber-500 text-white rounded-full text-sm font-bold hover:bg-amber-600 transition-all hover:shadow-lg hover:shadow-amber-500/25 flex items-center gap-2">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+          Llamar
+        </a>
+      </div>
+
+      <button id="menuBtn" class="md:hidden w-10 h-10 flex items-center justify-center rounded-lg bg-white/10 backdrop-blur border border-white/20">
+        <i data-lucide="menu" class="w-5 h-5 text-white"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="mobile-menu">
+    <div class="mobile-menu-inner">
+      <div class="p-6">
+        <button id="closeMenu" class="w-10 h-10 flex items-center justify-center rounded-lg bg-blue-50 hover:bg-blue-100 transition-colors mb-8">
+          <i data-lucide="x" class="w-5 h-5 text-blue-700"></i>
+        </button>
+        <div class="flex items-center gap-3 mb-8 px-2">
+          <div class="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center">
+            <span class="text-base font-black text-white leading-none">24<span class="text-amber-400">7</span></span>
+          </div>
+          <div>
+            <span class="text-sm font-bold text-slate-900 block leading-tight">MULTI RENTAL</span>
+            <span class="text-[9px] text-slate-500 font-medium tracking-widest uppercase">S.A de C.V</span>
+          </div>
+        </div>
+        <div class="flex flex-col gap-2">
+          <a href="#inicio" class="mobile-link px-4 py-3 rounded-xl text-slate-700 font-medium hover:bg-blue-50 hover:text-blue-700 transition-all">Inicio</a>
+          <a href="#nosotros" class="mobile-link px-4 py-3 rounded-xl text-slate-700 font-medium hover:bg-blue-50 hover:text-blue-700 transition-all">Nosotros</a>
+          <a href="#productos" class="mobile-link px-4 py-3 rounded-xl text-slate-700 font-medium hover:bg-blue-50 hover:text-blue-700 transition-all">Equipo de Renta</a>
+          <a href="#contacto" class="mobile-link px-4 py-3 rounded-xl text-slate-700 font-medium hover:bg-blue-50 hover:text-blue-700 transition-all">Contacto</a>
+          <a href="tel:+71219072" class="mt-4 px-5 py-3 bg-amber-500 text-white rounded-xl text-center font-bold hover:bg-amber-600 transition-colors flex items-center justify-center gap-2">
+            <i data-lucide="phone" class="w-4 h-4"></i>
+            2261 - 2765
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="menuOverlay" class="menu-overlay"></div>
+
+
+  <!-- ============ HERO ============ -->
+  <section id="inicio" class="hero-gradient wave-divider relative min-h-screen flex items-center justify-center overflow-hidden">
+    <div class="hero-decor absolute inset-0 overflow-hidden pointer-events-none">
+      <div class="absolute top-20 left-10 w-72 h-72 rounded-full bg-white/5 blur-3xl"></div>
+      <div class="absolute bottom-20 right-10 w-96 h-96 rounded-full bg-blue-400/10 blur-3xl"></div>
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full border border-white/5"></div>
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[750px] h-[750px] rounded-full border border-white/[0.03]"></div>
+      <div class="hero-grid absolute inset-0"></div>
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] clock-ring animate-spin-slow opacity-30"></div>
+    </div>
+
+    <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+      <div class="hidden-anim animate-fade-up inline-flex items-center gap-3 px-5 py-2.5 rounded-full bg-white/10 backdrop-blur border border-white/20 mb-8">
+        <div class="flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+          <span class="text-xs font-semibold text-white/90 tracking-wide">DISPONIBLES 24/7</span>
+        </div>
+        <div class="w-px h-4 bg-white/20"></div>
+        <span class="badge-247 px-2 py-0.5 rounded-md">247</span>
+      </div>
+
+      <h1 class="hidden-anim animate-fade-up delay-200 text-4xl sm:text-5xl md:text-7xl font-black text-white leading-[1.05] tracking-tight mb-6">
+        Renta de Equipo<br>
+        <span class="hero-accent-text">cuando lo necesites</span>
+      </h1>
+
+      <p class="hidden-anim animate-fade-up delay-400 text-lg md:text-xl text-blue-100/80 font-light max-w-2xl mx-auto mb-10 leading-relaxed">
+        Maquinaria, herramientas y equipos para tu proyecto. Servicio profesional las 24 horas, los 7 días de la semana en San Salavador, El Salvador.
+      </p>
+
+      <div class="hidden-anim animate-fade-up delay-600 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#productos" class="px-8 py-4 bg-white text-blue-700 rounded-full font-bold text-base hover:bg-blue-50 transition-all hover:shadow-xl hover:shadow-blue-900/20 hover:scale-105">
+          Ver Equipo Disponible
+        </a>
+        <a href="https://wa.me/76017886?text=Hola%20Multi%20Rental%2C%20me%20gustaría%20cotizar%20equipo%20de%20renta" target="_blank"
+           class="flex items-center gap-2 px-8 py-4 bg-green-500 text-white rounded-full font-bold text-base hover:bg-green-600 transition-all hover:shadow-xl hover:shadow-green-900/20 hover:scale-105">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Cotizar por WhatsApp
+        </a>
+      </div>
+
+      <div class="hidden-anim animate-fade-up delay-700 mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 text-sm">
+        <a href="tel:+76017886" class="flex items-center gap-2 text-blue-200/70 hover:text-white transition-colors">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+          2261 - 2765
+        </a>
+        <span class="hidden sm:block text-blue-300/30">|</span>
+        <a href="tel:+76017886" class="flex items-center gap-2 text-blue-200/70 hover:text-white transition-colors">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+          7900 - 2407
+        </a>
+      </div>
+
+      <div class="hidden-anim animate-fade-up delay-800 mt-14 grid grid-cols-3 gap-8 max-w-lg mx-auto">
+        <div class="stat-item text-center">
+          <div class="text-2xl md:text-3xl font-black text-white" data-count="500">0+</div>
+          <div class="text-xs text-blue-200/70 mt-1 uppercase tracking-wider">Equipos</div>
+        </div>
+        <div class="stat-item text-center">
+          <div class="text-2xl md:text-3xl font-black text-white" data-count="15">0+</div>
+          <div class="text-xs text-blue-200/70 mt-1 uppercase tracking-wider">Años</div>
+        </div>
+        <div class="stat-item text-center">
+          <div class="text-2xl md:text-3xl font-black text-white" data-count="2000">0+</div>
+          <div class="text-xs text-blue-200/70 mt-1 uppercase tracking-wider">Clientes</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="absolute bottom-24 left-1/2 -translate-x-1/2 animate-float">
+      <div class="w-6 h-10 rounded-full border-2 border-white/30 flex justify-center pt-2">
+        <div class="w-1 h-3 rounded-full bg-white/60 animate-bounce"></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ TICKER ============ -->
+  <div class="ticker-bar bg-blue-900 py-3 overflow-hidden border-y border-blue-800/50">
+    <div class="flex whitespace-nowrap">
+      <div class="ticker-track flex items-center gap-8 px-4">
+        <span class="flex items-center gap-2 text-blue-200/80 text-sm font-medium"><i data-lucide="clock" class="w-4 h-4 text-amber-400"></i> Servicio 24/7</span>
+        <span class="text-blue-700">•</span>
+        <span class="flex items-center gap-2 text-blue-200/80 text-sm font-medium"><i data-lucide="truck" class="w-4 h-4 text-amber-400"></i> Entrega a domicilio</span>
+        <span class="text-blue-700">•</span>
+        <span class="flex items-center gap-2 text-blue-200/80 text-sm font-medium"><i data-lucide="shield-check" class="w-4 h-4 text-amber-400"></i> Equipo verificado</span>
+        <span class="text-blue-700">•</span>
+        <span class="flex items-center gap-2 text-blue-200/80 text-sm font-medium"><i data-lucide="file-text" class="w-4 h-4 text-amber-400"></i> Facturación</span>
+        <span class="text-blue-700">•</span>
+        <span class="flex items-center gap-2 text-blue-200/80 text-sm font-medium"><i data-lucide="wrench" class="w-4 h-4 text-amber-400"></i> Soporte técnico</span>
+        <span class="text-blue-700">•</span>
+        <span class="flex items-center gap-2 text-blue-200/80 text-sm font-medium"><i data-lucide="hard-hat" class="w-4 h-4 text-amber-400"></i> Construcción</span>
+        <span class="text-blue-700">•</span>
+        <span class="flex items-center gap-2 text-blue-200/80 text-sm font-medium"><i data-lucide="clock" class="w-4 h-4 text-amber-400"></i> Servicio 24/7</span>
+        <span class="text-blue-700">•</span>
+        <span class="flex items-center gap-2 text-blue-200/80 text-sm font-medium"><i data-lucide="truck" class="w-4 h-4 text-amber-400"></i> Entrega a domicilio</span>
+        <span class="text-blue-700">•</span>
+        <span class="flex items-center gap-2 text-blue-200/80 text-sm font-medium"><i data-lucide="shield-check" class="w-4 h-4 text-amber-400"></i> Equipo verificado</span>
+        <span class="text-blue-700">•</span>
+        <span class="flex items-center gap-2 text-blue-200/80 text-sm font-medium"><i data-lucide="file-text" class="w-4 h-4 text-amber-400"></i> Facturación</span>
+        <span class="text-blue-700">•</span>
+        <span class="flex items-center gap-2 text-blue-200/80 text-sm font-medium"><i data-lucide="wrench" class="w-4 h-4 text-amber-400"></i> Soporte técnico</span>
+        <span class="text-blue-700">•</span>
+        <span class="flex items-center gap-2 text-blue-200/80 text-sm font-medium"><i data-lucide="hard-hat" class="w-4 h-4 text-amber-400"></i> Construcción</span>
+        <span class="text-blue-700">•</span>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============ MISIÓN Y VISIÓN ============ -->
+  <section id="nosotros" class="py-24 md:py-32 bg-white relative overflow-hidden">
+    <div class="blob-1"></div>
+    <div class="blob-2"></div>
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      <div class="text-center mb-16 md:mb-20">
+        <div class="hidden-anim inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-50 border border-blue-100 mb-6">
+          <i data-lucide="building-2" class="w-4 h-4 text-blue-500"></i>
+          <span class="text-xs font-semibold text-blue-600 tracking-wider uppercase">Sobre Nosotros</span>
+        </div>
+        <h2 class="hidden-anim text-3xl md:text-5xl font-bold text-slate-900 tracking-tight mb-4">
+          Quiénes <span class="text-blue-600">somos</span>
+        </h2>
+        <p class="hidden-anim text-lg text-slate-500 font-light max-w-2xl mx-auto">
+          Conoce los pilares que nos han posicionado como la empresa de renta de equipo más confiable en la región.
+        </p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <div class="hidden-anim mv-card bg-white rounded-2xl p-8 md:p-10 border border-slate-100 shadow-sm">
+          <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center mb-6">
+            <i data-lucide="target" class="w-7 h-7 text-blue-500"></i>
+          </div>
+          <h3 class="text-2xl font-bold text-slate-900 mb-4">Nuestra Misión</h3>
+          <p class="text-slate-600 leading-relaxed text-base">
+            Lorem Ipsum es simplemente el texto de relleno de las imprentas y archivos de texto. Lorem Ipsum ha sido el texto de relleno estándar de las industrias desde el año 1500, cuando un impresor (N. del T. persona que se dedica a la imprenta) desconocido usó una galería de textos y los mezcló de tal manera que logró hacer un libro de textos especimen. No sólo sobrevivió 500 años, sino que tambien ingresó como texto de relleno en documentos electrónicos, quedando esencialmente igual al original. Fue popularizado en los 60s con la creación de las hojas "Letraset", las cuales contenian pasajes de Lorem Ipsum, y más recientemente con software de autoedición, como por ejemplo Aldus PageMaker, el cual incluye versiones de Lorem Ipsum.
+          </p>
+          <div class="mt-6 flex items-center gap-3 text-sm text-blue-500 font-medium">
+            <div class="w-8 h-px bg-blue-200"></div>
+            Siempre disponibles para ti
+          </div>
+        </div>
+        <div class="hidden-anim mv-card bg-white rounded-2xl p-8 md:p-10 border border-slate-100 shadow-sm">
+          <div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center mb-6">
+            <i data-lucide="eye" class="w-7 h-7 text-blue-500"></i>
+          </div>
+          <h3 class="text-2xl font-bold text-slate-900 mb-4">Nuestra Visión</h3>
+          <p class="text-slate-600 leading-relaxed text-base">
+            Lorem Ipsum es simplemente el texto de relleno de las imprentas y archivos de texto. Lorem Ipsum ha sido el texto de relleno estándar de las industrias desde el año 1500, cuando un impresor (N. del T. persona que se dedica a la imprenta) desconocido usó una galería de textos y los mezcló de tal manera que logró hacer un libro de textos especimen. No sólo sobrevivió 500 años, sino que tambien ingresó como texto de relleno en documentos electrónicos, quedando esencialmente igual al original. Fue popularizado en los 60s con la creación de las hojas "Letraset", las cuales contenian pasajes de Lorem Ipsum, y más recientemente con software de autoedición, como por ejemplo Aldus PageMaker, el cual incluye versiones de Lorem Ipsum.
+          </p>
+          <div class="mt-6 flex items-center gap-3 text-sm text-blue-500 font-medium">
+            <div class="w-8 h-px bg-blue-200"></div>
+            Líderes regionales en renta
+          </div>
+        </div>
+      </div>
+      <div class="hidden-anim mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto">
+        <div class="text-center p-6 rounded-2xl bg-blue-50/50 border border-blue-100/50 hover:bg-blue-50 transition-colors">
+          <div class="w-10 h-10 rounded-xl bg-blue-100 flex items-center justify-center mx-auto mb-3"><i data-lucide="clock" class="w-5 h-5 text-blue-600"></i></div>
+          <span class="text-sm font-semibold text-slate-700">Disponibilidad</span>
+        </div>
+        <div class="text-center p-6 rounded-2xl bg-blue-50/50 border border-blue-100/50 hover:bg-blue-50 transition-colors">
+          <div class="w-10 h-10 rounded-xl bg-blue-100 flex items-center justify-center mx-auto mb-3"><i data-lucide="shield-check" class="w-5 h-5 text-blue-600"></i></div>
+          <span class="text-sm font-semibold text-slate-700">Confianza</span>
+        </div>
+        <div class="text-center p-6 rounded-2xl bg-blue-50/50 border border-blue-100/50 hover:bg-blue-50 transition-colors">
+          <div class="w-10 h-10 rounded-xl bg-blue-100 flex items-center justify-center mx-auto mb-3"><i data-lucide="wrench" class="w-5 h-5 text-blue-600"></i></div>
+          <span class="text-sm font-semibold text-slate-700">Calidad</span>
+        </div>
+        <div class="text-center p-6 rounded-2xl bg-blue-50/50 border border-blue-100/50 hover:bg-blue-50 transition-colors">
+          <div class="w-10 h-10 rounded-xl bg-blue-100 flex items-center justify-center mx-auto mb-3"><i data-lucide="handshake" class="w-5 h-5 text-blue-600"></i></div>
+          <span class="text-sm font-semibold text-slate-700">Compromiso</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ CATÁLOGO DE EQUIPO ============ -->
+  <section id="productos" class="py-24 md:py-32 bg-gradient-to-b from-white via-blue-50/30 to-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      <div class="text-center mb-16 md:mb-20">
+        <div class="hidden-anim inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-50 border border-blue-100 mb-6">
+          <i data-lucide="hard-hat" class="w-4 h-4 text-blue-500"></i>
+          <span class="text-xs font-semibold text-blue-600 tracking-wider uppercase">Catálogo</span>
+        </div>
+        <h2 class="hidden-anim text-3xl md:text-5xl font-bold text-slate-900 tracking-tight mb-4">Equipo de <span class="text-blue-600">Renta</span></h2>
+        <p class="hidden-anim text-lg text-slate-500 font-light max-w-2xl mx-auto">Contamos con una amplia variedad de maquinaria y herramientas en excelente estado. Cotiza fácilmente por WhatsApp.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="hidden-anim product-card bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm">
+          <div class="relative h-52 overflow-hidden bg-gradient-to-br from-blue-100 to-slate-50">
+            <img src="../Empresa/img/FurgonOficina.jpeg" alt="Excavadoras" class="product-img w-full h-full object-cover">
+            <div class="absolute top-4 left-4 badge-247 px-3 py-1 rounded-full">MÁS PEDIDO</div>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-2"><i data-lucide="zap" class="w-4 h-4 text-blue-500"></i><span class="text-xs font-semibold text-blue-500 uppercase tracking-wider">Energía</span></div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Furgon Oficina</h3>
+            <p class="text-slate-500 text-sm leading-relaxed mb-5">Optimiza tus operaciones en el terreno con nuestro furgón oficina totalmente equipado. La solución perfecta para proyectos de construcción, eventos corporativos, zonas industriales o puntos de atención temporal que exigen comodidad, movilidad y profesionalismo.</p>
+            <div class="flex items-center gap-2 mb-5"></div>
+            <a href="https://wa.me/76017886?text=Hola%20Multi%20Rental%2C%20me%20interesa%20cotizar%20Furgon%20Oficina" target="_blank" class="whatsapp-btn w-full flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-white font-semibold text-sm"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Cotizar por WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="hidden-anim product-card bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm">
+          <div class="relative h-52 overflow-hidden bg-gradient-to-br from-blue-100 to-slate-50">
+            <img src="../Empresa/img/PlantaElectrica.jpeg" alt="Andamios" class="product-img w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-2"><i data-lucide="layers" class="w-4 h-4 text-blue-500"></i><span class="text-xs font-semibold text-blue-500 uppercase tracking-wider">Estructuras</span></div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Planta Electrica</h3>
+            <p class="text-slate-500 text-sm leading-relaxed mb-5">Asegura la continuidad de tus operaciones con nuestro servicio de alquiler de plantas eléctricas de alta potencia.</p>
+            <div class="flex items-center gap-2 mb-5"></div>
+            <a href="https://wa.me/76017886?text=Hola%20Multi%20Rental%2C%20me%20interesa%20cotizar%20Planta%20Electrica" target="_blank" class="whatsapp-btn w-full flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-white font-semibold text-sm"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Cotizar por WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="hidden-anim product-card bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm">
+          <div class="relative h-52 overflow-hidden bg-gradient-to-br from-blue-100 to-slate-50">
+            <img src="../Empresa/img/MontaCarga.jpeg" alt="Generadores" class="product-img w-full h-full object-cover">
+            <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-sky-500 text-white text-xs font-bold">POPULAR</div>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-2"><i data-lucide="construction" class="w-4 h-4 text-blue-500"></i></i><span class="text-xs font-semibold text-blue-500 uppercase tracking-wider">Maquinaria Pesada</span></div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Monta Carga</h3>
+            <p class="text-slate-500 text-sm leading-relaxed mb-5">Optimiza el movimiento de tus mercancías y acelera tus tiempos de operación con nuestro servicio de alquiler de montacargas. Contamos con unidades modernas y de alta resistencia, ideales para almacenes, centros de distribución, obras de construcción y zonas de carga pesada</p>
+            <div class="flex items-center gap-2 mb-5"></div>
+            <a href="https://wa.me/76017886?text=Hola%20Multi%20Rental%2C%20me%20interesa%20cotizar%20Monta%20Cargas" target="_blank" class="whatsapp-btn w-full flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-white font-semibold text-sm"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Cotizar por WhatsApp</a>
+          </div>
+        </div>
+<!--
+        <div class="hidden-anim product-card bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm">
+          <div class="relative h-52 overflow-hidden bg-gradient-to-br from-blue-100 to-slate-50">
+            <img src="https://picsum.photos/seed/compressor-air/600/400.jpg" alt="Compresores" class="product-img w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-2"><i data-lucide="wind" class="w-4 h-4 text-blue-500"></i><span class="text-xs font-semibold text-blue-500 uppercase tracking-wider">Aire Comprimido</span></div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Compresores</h3>
+            <p class="text-slate-500 text-sm leading-relaxed mb-5">Compresores portátiles y estacionarios para herramientas neumáticas, pintura, limpieza y más. Incluye mangueras y accesorios completos.</p>
+            <div class="flex items-center gap-2 mb-5"><span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-600 text-xs font-medium">Portátiles</span><span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-600 text-xs font-medium">Tornillo</span><span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-600 text-xs font-medium">Accesorios</span></div>
+            <a href="https://wa.me/76017886?text=Hola%20Multi%20Rental%2C%20me%20interesa%20cotizar%20compresores" target="_blank" class="whatsapp-btn w-full flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-white font-semibold text-sm"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Cotizar por WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="hidden-anim product-card bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm">
+          <div class="relative h-52 overflow-hidden bg-gradient-to-br from-blue-100 to-slate-50">
+            <img src="https://picsum.photos/seed/power-tools-work/600/400.jpg" alt="Herramientas" class="product-img w-full h-full object-cover">
+            <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-amber-500 text-white text-xs font-bold">ECONÓMICO</div>
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-2"><i data-lucide="wrench" class="w-4 h-4 text-blue-500"></i><span class="text-xs font-semibold text-blue-500 uppercase tracking-wider">Herramientas</span></div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Herramientas Eléctricas</h3>
+            <p class="text-slate-500 text-sm leading-relaxed mb-5">Martillos demoledores, taladros, sierras, pulidoras y más. Todo el equipo necesario para construcción, remodelación y mantenimiento industrial.</p>
+            <div class="flex items-center gap-2 mb-5"><span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-600 text-xs font-medium">Eléctricas</span><span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-600 text-xs font-medium">Neumáticas</span><span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-600 text-xs font-medium">Manuales</span></div>
+            <a href="https://wa.me/76017886?text=Hola%20Multi%20Rental%2C%20me%20interesa%20cotizar%20herramientas%20eléctricas" target="_blank" class="whatsapp-btn w-full flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-white font-semibold text-sm"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Cotizar por WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="hidden-anim product-card bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm">
+          <div class="relative h-52 overflow-hidden bg-gradient-to-br from-blue-100 to-slate-50">
+            <img src="https://picsum.photos/seed/dump-truck-haul/600/400.jpg" alt="Transporte" class="product-img w-full h-full object-cover">
+          </div>
+          <div class="p-6">
+            <div class="flex items-center gap-2 mb-2"><i data-lucide="truck" class="w-4 h-4 text-blue-500"></i><span class="text-xs font-semibold text-blue-500 uppercase tracking-wider">Transporte</span></div>
+            <h3 class="text-xl font-bold text-slate-900 mb-2">Camiones y Transporte</h3>
+            <p class="text-slate-500 text-sm leading-relaxed mb-5">Camiones de volteo, pipas de agua, plataformas de transporte y mixedtos para el traslado de materiales y maquinaria pesada en tu obra.</p>
+            <div class="flex items-center gap-2 mb-5"><span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-600 text-xs font-medium">Volteo</span><span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-600 text-xs font-medium">Pipas</span><span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-600 text-xs font-medium">Plataformas</span></div>
+            <a href="https://wa.me/76017886?text=Hola%20Multi%20Rental%2C%20me%20interesa%20cotizar%20camiones%20y%20transporte" target="_blank" class="whatsapp-btn w-full flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-white font-semibold text-sm"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Cotizar por WhatsApp</a>
+          </div>
+        </div>
+      -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ CONTACTO ============ -->
+  <section id="contacto" class="py-24 md:py-32 bg-white relative overflow-hidden">
+    <div class="blob-1" style="top: auto; bottom: -200px; right: -200px;"></div>
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      <div class="text-center mb-16 md:mb-20">
+        <div class="hidden-anim inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-50 border border-blue-100 mb-6">
+          <i data-lucide="mail" class="w-4 h-4 text-blue-500"></i>
+          <span class="text-xs font-semibold text-blue-600 tracking-wider uppercase">Contacto</span>
+        </div>
+        <h2 class="hidden-anim text-3xl md:text-5xl font-bold text-slate-900 tracking-tight mb-4">¿Necesitas <span class="text-blue-600">cotizar</span>?</h2>
+        <p class="hidden-anim text-lg text-slate-500 font-light max-w-2xl mx-auto">Envíanos un correo con los detalles de tu proyecto y te responderemos con una cotización personalizada.</p>
+      </div>
+      <div class="grid lg:grid-cols-5 gap-12 max-w-6xl mx-auto">
+        <div class="lg:col-span-2 space-y-6">
+          <div class="hidden-anim flex items-start gap-4 p-5 rounded-2xl bg-blue-50/50 border border-blue-100/50 hover:bg-blue-50 transition-colors">
+            <div class="w-11 h-11 rounded-xl bg-blue-100 flex items-center justify-center flex-shrink-0"><i data-lucide="map-pin" class="w-5 h-5 text-blue-600"></i></div>
+            <div><h4 class="font-semibold text-slate-900 text-sm">Dirección</h4><p class="text-slate-500 text-sm mt-0.5">Complejo Industrial San Jorge #37<br></p></div>
+          </div>
+          <div class="hidden-anim flex items-start gap-4 p-5 rounded-2xl bg-blue-50/50 border border-blue-100/50 hover:bg-blue-50 transition-colors">
+            <div class="w-11 h-11 rounded-xl bg-blue-100 flex items-center justify-center flex-shrink-0"><i data-lucide="phone" class="w-5 h-5 text-blue-600"></i></div>
+            <div><h4 class="font-semibold text-slate-900 text-sm">Teléfonos</h4><a href="tel:+76017886" class="text-slate-500 text-sm mt-0.5 block hover:text-blue-600 transition-colors">2261 - 2765</a><a href="tel:+5279002407" class="text-slate-500 text-sm mt-0.5 block hover:text-blue-600 transition-colors">7900 - 2407</a></div>
+          </div>
+          <div class="hidden-anim flex items-start gap-4 p-5 rounded-2xl bg-green-50/50 border border-green-100/50 hover:bg-green-50 transition-colors">
+            <div class="w-11 h-11 rounded-xl bg-green-100 flex items-center justify-center flex-shrink-0"><svg class="w-5 h-5 text-green-600" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></div>
+            <div><h4 class="font-semibold text-slate-900 text-sm">WhatsApp</h4><a href="https://wa.me/76017886" target="_blank" class="text-slate-500 text-sm mt-0.5 block hover:text-green-600 transition-colors">2261 - 2765</a><a href="https://wa.me/5279002407" target="_blank" class="text-slate-500 text-sm mt-0.5 block hover:text-green-600 transition-colors">7900 - 2407</a></div>
+          </div>
+          <div class="hidden-anim flex items-start gap-4 p-5 rounded-2xl bg-blue-50/50 border border-blue-100/50 hover:bg-blue-50 transition-colors">
+            <div class="w-11 h-11 rounded-xl bg-amber-100 flex items-center justify-center flex-shrink-0"><i data-lucide="clock" class="w-5 h-5 text-amber-600"></i></div>
+            <div><h4 class="font-semibold text-slate-900 text-sm">Horario de Atención</h4><p class="text-slate-500 text-sm mt-0.5"><strong class="text-amber-600">24 horas</strong>, 7 días a la semana</p><p class="text-slate-400 text-xs mt-1">Oficina: Lun - Vie 8:00 - 18:00</p></div>
+          </div>
+        </div>
+        <div class="lg:col-span-3">
+          <form id="contactForm" class="hidden-anim bg-white rounded-2xl p-8 md:p-10 border border-slate-100 shadow-lg shadow-blue-900/5">
+            <div class="grid sm:grid-cols-2 gap-5 mb-5">
+              <div><label class="block text-sm font-medium text-slate-700 mb-2">Nombre completo *</label><input type="text" name="name" required placeholder="Tu nombre" class="form-input w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50/50 text-slate-900 text-sm placeholder:text-slate-400 outline-none transition-all"></div>
+              <div><label class="block text-sm font-medium text-slate-700 mb-2">Correo electrónico *</label><input type="email" name="email" required placeholder="correo@ejemplo.com" class="form-input w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50/50 text-slate-900 text-sm placeholder:text-slate-400 outline-none transition-all"></div>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-5 mb-5">
+              <div><label class="block text-sm font-medium text-slate-700 mb-2">Teléfono</label><input type="tel" name="phone" placeholder="(226) 000-0000" class="form-input w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50/50 text-slate-900 text-sm placeholder:text-slate-400 outline-none transition-all"></div>
+              <div><label class="block text-sm font-medium text-slate-700 mb-2">Equipo de interés</label><select name="product" class="form-input w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50/50 text-slate-900 text-sm outline-none transition-all appearance-none select-arrow"><option value="">Seleccionar equipo</option><option value="Excavadoras">Excavadoras</option><option value="Andamios y Plataformas">Andamios y Plataformas</option><option value="Generadores Eléctricos">Generadores Eléctricos</option><option value="Compresores">Compresores</option><option value="Herramientas Eléctricas">Herramientas Eléctricas</option><option value="Camiones y Transporte">Camiones y Transporte</option><option value="Otro">Otro equipo</option></select></div>
+            </div>
+            <div class="mb-5"><label class="block text-sm font-medium text-slate-700 mb-2">Asunto *</label><input type="text" name="subject" required placeholder="Ej: Cotización de excavadora para obra en..." class="form-input w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50/50 text-slate-900 text-sm placeholder:text-slate-400 outline-none transition-all"></div>
+            <div class="mb-6"><label class="block text-sm font-medium text-slate-700 mb-2">Mensaje / Detalles del proyecto *</label><textarea name="message" required rows="5" placeholder="Describe tu proyecto, fecha de inicio, duración estimada..." class="form-input w-full px-4 py-3 rounded-xl border border-slate-200 bg-slate-50/50 text-slate-900 text-sm placeholder:text-slate-400 outline-none transition-all resize-none"></textarea></div>
+            <div id="formStatus" class="hidden mb-4 px-4 py-3 rounded-xl text-sm font-medium"></div>
+            <button type="submit" id="submitBtn" class="submit-btn w-full flex items-center justify-center gap-2 px-6 py-4 bg-blue-600 text-white rounded-xl font-bold text-sm hover:bg-blue-700 transition-all hover:shadow-lg hover:shadow-blue-900/20 active:scale-[0.98]"><i data-lucide="send" class="w-4 h-4"></i>Enviar Correo</button>
+            <p class="text-center text-xs text-slate-400 mt-4">También puedes llamarnos al <strong class="text-slate-500">2261 - 2765</strong> para atención inmediata.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-slate-900 text-white pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+        <div class="sm:col-span-2 lg:col-span-1">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-lg bg-blue-600 flex items-center justify-center"><span class="text-lg font-black text-white leading-none">24<span class="text-amber-400">7</span></span></div>
+            <div><span class="text-base font-bold block leading-tight">MULTI RENTAL</span><span class="text-[9px] text-slate-400 font-medium tracking-widest uppercase">S.A de C.V</span></div>
+          </div>
+          <p class="text-slate-400 text-sm leading-relaxed mb-4">Renta de maquinaria y equipo de construcción con servicio las 24 horas del día. Tu socio confiable en Córdoba, Veracruz.</p>
+          <div class="flex items-center gap-2 text-amber-400 text-xs font-bold"><i data-lucide="clock" class="w-4 h-4"></i>SERVICIO 24/7</div>
+        </div>
+        <div>
+          <h4 class="font-semibold text-sm mb-4 text-white">Equipo de Renta</h4>
+          <ul class="space-y-2.5">
+            <li><a href="#productos" class="text-slate-400 text-sm hover:text-blue-400 transition-colors">Furgon Oficina</a></li>
+            <li><a href="#productos" class="text-slate-400 text-sm hover:text-blue-400 transition-colors">Planta Electrica</a></li>
+            <li><a href="#productos" class="text-slate-400 text-sm hover:text-blue-400 transition-colors">Monta Carga</a></li>
+        </div>
+        <div>
+          <h4 class="font-semibold text-sm mb-4 text-white">Empresa</h4>
+          <ul class="space-y-2.5"><li><a href="#nosotros" class="text-slate-400 text-sm hover:text-blue-400 transition-colors">Misión y Visión</a></li><li><a href="#" class="text-slate-400 text-sm hover:text-blue-400 transition-colors">Nuestro Equipo</a></li><li><a href="#" class="text-slate-400 text-sm hover:text-blue-400 transition-colors">Términos y Condiciones</a></li><li><a href="#" class="text-slate-400 text-sm hover:text-blue-400 transition-colors">Política de Privacidad</a></li></ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-sm mb-4 text-white">Contacto</h4>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-slate-500 mt-0.5 flex-shrink-0"></i><span class="text-slate-400 text-sm">Complejo Industrial San Jorge #37</span></li>
+            <li><a href="tel:+76017886" class="flex items-center gap-2 text-slate-400 text-sm hover:text-blue-400 transition-colors"><i data-lucide="phone" class="w-4 h-4 flex-shrink-0"></i> 2261 - 2765</a></li>
+            <li><a href="tel:+76017886" class="flex items-center gap-2 text-slate-400 text-sm hover:text-blue-400 transition-colors"><i data-lucide="phone" class="w-4 h-4 flex-shrink-0"></i> 7900 - 2407</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-slate-800 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-slate-500 text-xs">© 2026 MULTI RENTAL S.A de C.V. Todos los derechos reservados.</p>
+        <p class="text-slate-600 text-xs">Complejo Industrial San Jorge #37 </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a href="https://wa.me/76017886?text=Hola%20Multi%20Rental%2C%20necesito%20información%20sobre%20equipo%20de%20renta" target="_blank" class="float-whatsapp fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-green-500 flex items-center justify-center shadow-lg transition-all duration-300">
+    <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Toast -->
+  <div id="toast" class="toast fixed top-6 right-6 z-[70] max-w-sm w-full">
+    <div class="flex items-start gap-3 px-5 py-4 rounded-2xl bg-white shadow-2xl border border-slate-100">
+      <div id="toastIcon" class="w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0"></div>
+      <div class="flex-1 min-w-0">
+        <p id="toastTitle" class="text-sm font-semibold text-slate-900"></p>
+        <p id="toastMsg" class="text-xs text-slate-500 mt-0.5"></p>
+      </div>
+      <button onclick="hideToast()" class="text-slate-400 hover:text-slate-600 transition-colors flex-shrink-0"><i data-lucide="x" class="w-4 h-4"></i></button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="../Empresa/js/script.js"></script>
+</body>
+</html>
